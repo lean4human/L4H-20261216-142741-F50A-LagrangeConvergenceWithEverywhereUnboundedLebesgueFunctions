@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-142741-F50A-LagrangeConvergenceWithEverywhereUnboundedLebesgueFunctions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7b61830c052db77e98774138512761a29bfdfbef3c59dbb7b1b3c8dff36a4ad8",
+      "source": {
+        "revision": "3fb6e3e2ecf33639f3b5e2f7539e8f5b153fd188",
+        "path": "README.md",
+        "sha256": "fddecdf70e2ed194a0dd601e212d1c8da9465d31fc16f69ce2d6ce1e13de38ad",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 3, printed p. 74 (PDF page 16), equation (1) and the question beginning “Is there a matrix (1) for which”.",
+        "prior_credit": "QuietMethod’s July 2026 written proof builds on the collision-pair construction posted by Liam Price. It proves unboundedness on the closed interval and constructs a convergence point in the initial interior interval for each function."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a triangular array of the stated kind such that\n$$\n\\limsup_{n\\to\\infty}\\lambda_n(x)=+\\infty\n\\qquad\\text{for every }x\\in(-1,1),\n$$\nwhile for every continuous function $f:[-1,1]\\to\\mathbb{R}$ there exists a point $x\\in[-1,1]$ at which\n$$\n\\lim_{n\\to\\infty}L_nf(x)=f(x)?\n$$\nThe convergence point may depend on $f$.",
+          "title": "Erdős Problem 671, Part II — Lagrange convergence with everywhere unbounded Lebesgue functions",
+          "value": "The question asks whether a single array can make the Lebesgue functions unbounded at every interior point and give each continuous function a convergence point in the closed interval. QuietMethod’s later construction gives the stronger conclusion that for each continuous function, the convergence point can be chosen in the interior."
+        },
+        "zh": {
+          "statement": "是否存在一个满足所列条件的插值三角阵，使得\n$$\n\\limsup_{n\\to\\infty}\\lambda_n(x)=+\\infty\n\\qquad\\text{对每个 }x\\in(-1,1)\\text{ 都成立},\n$$\n同时对每个连续函数 $f:[-1,1]\\to\\mathbb{R}$，都存在一点 $x\\in[-1,1]$ 满足\n$$\n\\lim_{n\\to\\infty}L_nf(x)=f(x)?\n$$\n收敛点可以随 $f$ 改变。",
+          "title": "埃尔德什第 671 题第二问：Lebesgue 函数处处无界时的拉格朗日插值收敛",
+          "value": "原题询问同一个三角阵能否使 Lebesgue 函数列在每个内点无界，同时让每个连续函数在闭区间内都有一个收敛点。QuietMethod 后来的构造给出了更强的结论，即每个连续函数的收敛点都可取在内点。"
+        }
+      }
+    }
+  }
 }
